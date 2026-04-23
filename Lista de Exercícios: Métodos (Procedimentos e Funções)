@@ -34,3 +34,42 @@ int main()
      
      return resultado;
     } 
+
+
+
+2. Sequencia de Fibonnacci
+
+#include <stdio.h>
+void gerarFibonacci(int n);
+
+int main()
+{
+    
+    int termos;
+    scanf("%d", &termos);
+    
+    if(termos < 1){
+        printf("numero invalido");
+    }
+    else{
+        gerarFibonacci(termos);
+        printf("\n");
+    }
+    
+     return 0;
+}
+
+void gerarFibonacci(int n){
+    long long t1 = 0, t2 = 1, proximoTermo;
+    
+    for(int i = 1; i <= n; i++){
+        printf("%lld ", t1);
+        
+        proximoTermo = t1 + t2;
+        t1 = t2;
+        t2 = proximoTermo;
+    }
+        
+    }
+    
+    

@@ -1,0 +1,36 @@
+1. Cálculo de Fatorial
+
+
+
+
+
+#include <stdio.h>
+long long calcularFatorial(int n);
+
+int main()
+{
+    int num;
+    
+    scanf("%d", &num);
+    
+    if(num <=0 ){
+        printf("numero invalido");
+    }
+    
+    else{
+         printf("lld\n", calcularFatorial(num));
+    }
+    
+    return 0;
+}
+
+ long long calcularFatorial(int n) {
+     long long resultado = 1;
+     
+     for(int i = 1; i <= n; i++){
+          resultado *= i;
+     }
+  
+     
+     return resultado;
+    } 
